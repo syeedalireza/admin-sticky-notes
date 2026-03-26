@@ -1,0 +1,185 @@
+/**
+ * Admin Sticky Notes - RTL Styles
+ *
+ * @package AdminStickyNotes
+ */
+
+/* RTL Support */
+body.rtl .asn-admin-page,
+body.rtl .asn-modal-content,
+body.rtl .asn-dashboard-widget {
+	direction: rtl;
+	text-align: right;
+}
+
+/* Dashicons RTL */
+body.rtl .button .dashicons,
+body.rtl .asn-note-actions .button .dashicons {
+	margin-right: 0;
+	margin-left: 5px;
+}
+
+/* Color Preview RTL */
+body.rtl .asn-color-preview {
+	margin-left: 0;
+	margin-right: 10px;
+}
+
+/* Kanban RTL */
+body.rtl .asn-kanban-page {
+	margin: 20px 0 20px 20px;
+}
+
+body.rtl .asn-kanban-header,
+body.rtl .asn-kanban-board,
+body.rtl .asn-column-header,
+body.rtl .asn-card-header,
+body.rtl .asn-card-meta {
+	flex-direction: row-reverse;
+}
+
+body.rtl .asn-kanban-card,
+body.rtl .asn-kanban-card.asn-color-yellow,
+body.rtl .asn-kanban-card.asn-color-blue,
+body.rtl .asn-kanban-card.asn-color-green,
+body.rtl .asn-kanban-card.asn-color-pink,
+body.rtl .asn-kanban-card.asn-color-orange,
+body.rtl .asn-kanban-card.asn-color-purple {
+	border-left: none;
+	border-right-width: 4px;
+	border-right-style: solid;
+}
+
+body.rtl .asn-kanban-card.asn-color-yellow {
+	border-right-color: #f9d71c;
+}
+
+body.rtl .asn-kanban-card.asn-color-blue {
+	border-right-color: #3498db;
+}
+
+body.rtl .asn-kanban-card.asn-color-green {
+	border-right-color: #2ecc71;
+}
+
+body.rtl .asn-kanban-card.asn-color-pink {
+	border-right-color: #e91e63;
+}
+
+body.rtl .asn-kanban-card.asn-color-orange {
+	border-right-color: #ff9800;
+}
+
+body.rtl .asn-kanban-card.asn-color-purple {
+	border-right-color: #9c27b0;
+}
+
+/* Toolbar RTL */
+body.rtl .asn-toolbar {
+	flex-direction: row-reverse;
+}
+
+body.rtl .asn-filters {
+	flex-direction: row-reverse;
+}
+
+/* Note Card RTL */
+body.rtl .asn-note-card.asn-color-yellow,
+body.rtl .asn-note-card.asn-color-blue,
+body.rtl .asn-note-card.asn-color-green,
+body.rtl .asn-note-card.asn-color-pink,
+body.rtl .asn-note-card.asn-color-orange,
+body.rtl .asn-note-card.asn-color-purple {
+	border-left: none;
+	border-right-width: 4px;
+	border-right-style: solid;
+}
+
+body.rtl .asn-note-card.asn-color-yellow {
+	border-right-color: #f9d71c;
+}
+
+body.rtl .asn-note-card.asn-color-blue {
+	border-right-color: #3498db;
+}
+
+body.rtl .asn-note-card.asn-color-green {
+	border-right-color: #2ecc71;
+}
+
+body.rtl .asn-note-card.asn-color-pink {
+	border-right-color: #e91e63;
+}
+
+body.rtl .asn-note-card.asn-color-orange {
+	border-right-color: #ff9800;
+}
+
+body.rtl .asn-note-card.asn-color-purple {
+	border-right-color: #9c27b0;
+}
+
+/* Priority Badge RTL */
+body.rtl .asn-note-priority {
+	right: auto;
+	left: 10px;
+}
+
+/* Note Header RTL */
+body.rtl .asn-note-header {
+	padding-right: 0;
+	padding-left: 60px;
+}
+
+body.rtl .asn-note-meta {
+	flex-direction: row-reverse;
+}
+
+/* Note Actions RTL */
+body.rtl .asn-note-actions {
+	flex-direction: row-reverse;
+}
+
+/* Modal RTL */
+body.rtl .asn-modal-header {
+	flex-direction: row-reverse;
+}
+
+body.rtl .asn-modal-footer {
+	flex-direction: row-reverse;
+}
+
+/* Dashboard Widget RTL */
+body.rtl .asn-widget-note {
+	border-left: none;
+	border-right: 3px solid #ddd;
+}
+
+body.rtl .asn-widget-note.asn-priority-high,
+body.rtl .asn-widget-note.asn-priority-urgent {
+	border-right-color: #d32f2f;
+}
+
+body.rtl .asn-note-header {
+	flex-direction: row-reverse;
+}
+
+body.rtl .asn-note-due-date {
+	flex-direction: row-reverse;
+}
+
+body.rtl .asn-widget-footer {
+	flex-direction: row-reverse;
+}
+
+/* Form RTL */
+body.rtl .asn-form-group label {
+	text-align: right;
+}
+
+/* Dashicons RTL */
+body.rtl .dashicons {
+	margin-left: 5px;
+	margin-right: 0;
+}
+

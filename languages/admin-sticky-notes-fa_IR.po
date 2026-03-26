@@ -1,0 +1,483 @@
+# Copyright (C) 2024 Admin Sticky Notes
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Admin Sticky Notes 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/admin-sticky-notes\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-01-01 00:00:00+00:00\n"
+"Last-Translator: \n"
+"Language-Team: Persian\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
+"X-Generator: Poedit 3.0\n"
+
+#: admin/class-admin-menu.php
+msgid "Sticky Notes"
+msgstr "یادداشت‌های چسبان"
+
+msgid "All Notes"
+msgstr "همه یادداشت‌ها"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Are you sure you want to delete this note?"
+msgstr "آیا مطمئن هستید که می‌خواهید این یادداشت را حذف کنید؟"
+
+msgid "Loading..."
+msgstr "در حال بارگذاری..."
+
+msgid "An error occurred. Please try again."
+msgstr "خطایی رخ داد. لطفا دوباره تلاش کنید."
+
+msgid "Title is required."
+msgstr "عنوان الزامی است."
+
+msgid "Saved!"
+msgstr "ذخیره شد!"
+
+msgid "Deleted!"
+msgstr "حذف شد!"
+
+msgid "New Note"
+msgstr "یادداشت جدید"
+
+msgid "Edit Note"
+msgstr "ویرایش یادداشت"
+
+#: admin/class-dashboard-widget.php
+msgid "My Sticky Notes"
+msgstr "یادداشت‌های من"
+
+msgid "Total"
+msgstr "کل"
+
+msgid "Active"
+msgstr "فعال"
+
+msgid "Completed"
+msgstr "تکمیل شده"
+
+msgid "No active notes. Create your first note!"
+msgstr "هیچ یادداشت فعالی وجود ندارد. اولین یادداشت خود را بسازید!"
+
+msgid "View All Notes"
+msgstr "مشاهده همه یادداشت‌ها"
+
+msgid "Add New"
+msgstr "افزودن"
+
+#: admin/partials/admin-display.php
+msgid "Add New Note"
+msgstr "افزودن یادداشت جدید"
+
+msgid "Search notes..."
+msgstr "جستجوی یادداشت‌ها..."
+
+msgid "All Types"
+msgstr "همه انواع"
+
+msgid "Note"
+msgstr "یادداشت"
+
+msgid "Todo"
+msgstr "کارها"
+
+msgid "Reminder"
+msgstr "یادآوری"
+
+msgid "Important"
+msgstr "مهم"
+
+msgid "All Priorities"
+msgstr "همه اولویت‌ها"
+
+msgid "Low"
+msgstr "کم"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "High"
+msgstr "زیاد"
+
+msgid "Urgent"
+msgstr "فوری"
+
+msgid "All Status"
+msgstr "همه وضعیت‌ها"
+
+msgid "Filter"
+msgstr "فیلتر"
+
+msgid "Loading notes..."
+msgstr "در حال بارگذاری یادداشت‌ها..."
+
+msgid "No notes found. Create your first note!"
+msgstr "هیچ یادداشتی پیدا نشد. اولین یادداشت خود را بسازید!"
+
+msgid "Title"
+msgstr "عنوان"
+
+msgid "Type"
+msgstr "نوع"
+
+msgid "Priority"
+msgstr "اولویت"
+
+msgid "Color"
+msgstr "رنگ"
+
+msgid "Yellow"
+msgstr "زرد"
+
+msgid "Blue"
+msgstr "آبی"
+
+msgid "Green"
+msgstr "سبز"
+
+msgid "Pink"
+msgstr "صورتی"
+
+msgid "Orange"
+msgstr "نارنجی"
+
+msgid "Purple"
+msgstr "بنفش"
+
+msgid "Content"
+msgstr "محتوا"
+
+msgid "Category"
+msgstr "دسته‌بندی"
+
+msgid "Due Date"
+msgstr "تاریخ سررسید"
+
+msgid "Tags"
+msgstr "برچسب‌ها"
+
+msgid "Comma separated tags"
+msgstr "برچسب‌ها را با کاما جدا کنید"
+
+msgid "Share with all administrators"
+msgstr "اشتراک‌گذاری با همه مدیران"
+
+msgid "Cancel"
+msgstr "انصراف"
+
+msgid "Save Note"
+msgstr "ذخیره یادداشت"
+
+#: admin/partials/settings-display.php
+msgid "Settings saved successfully!"
+msgstr "تنظیمات با موفقیت ذخیره شد!"
+
+msgid "Default Color"
+msgstr "رنگ پیش‌فرض"
+
+msgid "Default Priority"
+msgstr "اولویت پیش‌فرض"
+
+msgid "Dashboard Widget Limit"
+msgstr "محدودیت ویجت داشبورد"
+
+msgid "Number of notes to display in the dashboard widget."
+msgstr "تعداد یادداشت‌هایی که در ویجت داشبورد نمایش داده می‌شوند."
+
+msgid "Auto-save Interval (seconds)"
+msgstr "فاصله ذخیره خودکار (ثانیه)"
+
+msgid "How often to auto-save notes while editing."
+msgstr "هر چند وقت یکبار یادداشت‌ها هنگام ویرایش ذخیره شوند."
+
+msgid "Notifications"
+msgstr "اعلان‌ها"
+
+msgid "Enable dashboard notifications"
+msgstr "فعال‌سازی اعلان‌های داشبورد"
+
+msgid "Enable email reminders for due dates"
+msgstr "فعال‌سازی یادآوری ایمیل برای تاریخ سررسید"
+
+msgid "Display Options"
+msgstr "گزینه‌های نمایش"
+
+msgid "Show sticky notes on all admin pages"
+msgstr "نمایش یادداشت‌های چسبان در همه صفحات مدیریت"
+
+msgid "If enabled, you can see floating sticky notes on any admin page."
+msgstr "در صورت فعال بودن، می‌توانید یادداشت‌های شناور را در هر صفحه مدیریتی مشاهده کنید."
+
+#: includes/class-ajax-handler.php
+msgid "Permission denied."
+msgstr "دسترسی رد شد."
+
+msgid "Note not found."
+msgstr "یادداشت پیدا نشد."
+
+msgid "Note updated successfully."
+msgstr "یادداشت با موفقیت به‌روزرسانی شد."
+
+msgid "Failed to update note."
+msgstr "به‌روزرسانی یادداشت ناموفق بود."
+
+msgid "Note created successfully."
+msgstr "یادداشت با موفقیت ایجاد شد."
+
+msgid "Failed to create note."
+msgstr "ایجاد یادداشت ناموفق بود."
+
+msgid "Invalid note ID."
+msgstr "شناسه یادداشت نامعتبر است."
+
+msgid "Note deleted successfully."
+msgstr "یادداشت با موفقیت حذف شد."
+
+msgid "Failed to delete note."
+msgstr "حذف یادداشت ناموفق بود."
+
+msgid "Status updated."
+msgstr "وضعیت به‌روزرسانی شد."
+
+msgid "Failed to update status."
+msgstr "به‌روزرسانی وضعیت ناموفق بود."
+
+msgid "Position updated."
+msgstr "موقعیت به‌روزرسانی شد."
+
+msgid "Failed to update position."
+msgstr "به‌روزرسانی موقعیت ناموفق بود."
+
+#: Kanban Board
+msgid "Kanban Board"
+msgstr "تابلو کانبان"
+
+msgid "List View"
+msgstr "نمای لیستی"
+
+msgid "Add Column"
+msgstr "افزودن ستون"
+
+msgid "Column Title"
+msgstr "عنوان ستون"
+
+msgid "Save Column"
+msgstr "ذخیره ستون"
+
+msgid "Edit Column"
+msgstr "ویرایش ستون"
+
+msgid "Delete Column"
+msgstr "حذف ستون"
+
+msgid "Add Card"
+msgstr "افزودن کارت"
+
+msgid "Loading board..."
+msgstr "در حال بارگذاری تابلو..."
+
+msgid "No columns found. Add your first column!"
+msgstr "هیچ ستونی یافت نشد. اولین ستون خود را اضافه کنید!"
+
+msgid "Are you sure you want to delete this column? All cards will be moved to the first column."
+msgstr "آیا مطمئن هستید که می‌خواهید این ستون را حذف کنید؟ تمام کارت‌ها به اولین ستون منتقل می‌شوند."
+
+msgid "Column title is required."
+msgstr "عنوان ستون الزامی است."
+
+msgid "Column created successfully."
+msgstr "ستون با موفقیت ایجاد شد."
+
+msgid "Failed to create column."
+msgstr "ایجاد ستون ناموفق بود."
+
+msgid "Column updated successfully."
+msgstr "ستون با موفقیت به‌روزرسانی شد."
+
+msgid "Failed to update column."
+msgstr "به‌روزرسانی ستون ناموفق بود."
+
+msgid "Column deleted successfully."
+msgstr "ستون با موفقیت حذف شد."
+
+msgid "Cannot delete default column or column not found."
+msgstr "نمی‌توان ستون پیش‌فرض را حذف کرد یا ستون یافت نشد."
+
+msgid "Note moved successfully."
+msgstr "یادداشت با موفقیت جابجا شد."
+
+msgid "Failed to move note."
+msgstr "جابجایی یادداشت ناموفق بود."
+
+msgid "Columns reordered successfully."
+msgstr "ستون‌ها با موفقیت مرتب شدند."
+
+msgid "Positions updated successfully."
+msgstr "موقعیت‌ها با موفقیت به‌روزرسانی شدند."
+
+msgid "To Do"
+msgstr "کارها"
+
+msgid "In Progress"
+msgstr "در حال انجام"
+
+msgid "Review"
+msgstr "بررسی"
+
+msgid "Done"
+msgstr "تمام شده"
+
+#: Kanban Setup
+msgid "Kanban Setup"
+msgstr "راه‌اندازی کانبان"
+
+msgid "Kanban Setup & Diagnostics"
+msgstr "راه‌اندازی و تشخیص کانبان"
+
+msgid "This page helps you diagnose and fix Kanban Board issues."
+msgstr "این صفحه به شما کمک می‌کند مشکلات تابلو کانبان را تشخیص و رفع کنید."
+
+msgid "Overall Status"
+msgstr "وضعیت کلی"
+
+msgid "Kanban Ready"
+msgstr "آمادگی کانبان"
+
+msgid "Yes - Everything is working!"
+msgstr "بله - همه چیز کار می‌کند!"
+
+msgid "No - Setup required!"
+msgstr "خیر - نیاز به راه‌اندازی!"
+
+msgid "Tables Exist"
+msgstr "جداول موجود است"
+
+msgid "Yes"
+msgstr "بله"
+
+msgid "No - Run setup below"
+msgstr "خیر - راه‌اندازی را اجرا کنید"
+
+msgid "Default Columns Exist"
+msgstr "ستون‌های پیش‌فرض موجود است"
+
+msgid "Statistics"
+msgstr "آمار"
+
+msgid "Total Columns"
+msgstr "کل ستون‌ها"
+
+msgid "Default Columns"
+msgstr "ستون‌های پیش‌فرض"
+
+msgid "expected"
+msgstr "انتظار می‌رود"
+
+msgid "Total Notes"
+msgstr "کل یادداشت‌ها"
+
+msgid "Notes in Columns"
+msgstr "یادداشت‌ها در ستون‌ها"
+
+msgid "Notes without Column"
+msgstr "یادداشت‌های بدون ستون"
+
+msgid "These notes will not appear in Kanban view"
+msgstr "این یادداشت‌ها در نمای کانبان نمایش داده نمی‌شوند"
+
+msgid "System Information"
+msgstr "اطلاعات سیستم"
+
+msgid "Plugin Version"
+msgstr "نسخه پلاگین"
+
+msgid "WordPress Version"
+msgstr "نسخه وردپرس"
+
+msgid "PHP Version"
+msgstr "نسخه PHP"
+
+msgid "Database Prefix"
+msgstr "پیشوند دیتابیس"
+
+msgid "⚠️ Action Required"
+msgstr "⚠️ نیاز به اقدام"
+
+msgid "The Kanban Board is not fully set up. Click the button below to run the setup process."
+msgstr "تابلو کانبان به طور کامل راه‌اندازی نشده است. روی دکمه زیر کلیک کنید تا فرآیند راه‌اندازی اجرا شود."
+
+msgid "Run Setup Now"
+msgstr "اجرای راه‌اندازی"
+
+msgid "What will this do?"
+msgstr "این کار چه می‌کند؟"
+
+msgid "Create the columns database table"
+msgstr "ایجاد جدول دیتابیس ستون‌ها"
+
+msgid "Add column_id field to notes table"
+msgstr "اضافه کردن فیلد column_id به جدول یادداشت‌ها"
+
+msgid "Create 4 default columns (To Do, In Progress, Review, Done)"
+msgstr "ایجاد ۴ ستون پیش‌فرض (کارها، در حال انجام، بررسی، تمام شده)"
+
+msgid "Your existing notes will not be deleted"
+msgstr "یادداشت‌های موجود شما حذف نخواهند شد"
+
+msgid "Setup completed! Please check the status below."
+msgstr "راه‌اندازی تکمیل شد! لطفاً وضعیت زیر را بررسی کنید."
+
+msgid "Everything is Ready!"
+msgstr "همه چیز آماده است!"
+
+msgid "Your Kanban Board is fully set up and ready to use."
+msgstr "تابلو کانبان شما به طور کامل راه‌اندازی شده و آماده استفاده است."
+
+msgid "Go to Kanban Board"
+msgstr "برو به تابلو کانبان"
+
+msgid "Alternative: Manual Activation"
+msgstr "روش جایگزین: فعال‌سازی دستی"
+
+msgid "If the button above doesn't work, you can manually trigger the setup:"
+msgstr "اگر دکمه بالا کار نمی‌کند، می‌توانید به صورت دستی راه‌اندازی را انجام دهید:"
+
+msgid "Go to Plugins page"
+msgstr "به صفحه افزونه‌ها بروید"
+
+msgid "Deactivate Admin Sticky Notes"
+msgstr "غیرفعال کردن Admin Sticky Notes"
+
+msgid "Activate it again"
+msgstr "دوباره فعال کنید"
+
+msgid "Return to this page"
+msgstr "به این صفحه برگردید"
+
+msgid "Back to Notes"
+msgstr "بازگشت به یادداشت‌ها"
+
+msgid "⚠️ Setup Required"
+msgstr "⚠️ نیاز به راه‌اندازی"
+
+msgid "The Kanban Board feature requires initial setup. Please run the setup to create the necessary database tables and default columns."
+msgstr "ویژگی تابلو کانبان نیاز به راه‌اندازی اولیه دارد. لطفاً راه‌اندازی را اجرا کنید تا جداول و ستون‌های پیش‌فرض ایجاد شوند."
+
+msgid "Go to Setup Page"
+msgstr "برو به صفحه راه‌اندازی"
+
+msgid "Quick Fix"
+msgstr "رفع سریع مشکل"
+
+msgid "You can also fix this by deactivating and reactivating the plugin:"
+msgstr "همچنین می‌توانید با غیرفعال و فعال کردن مجدد پلاگین، این مشکل را برطرف کنید:"
+
+msgid "You do not have sufficient permissions to access this page."
+msgstr "شما مجوز کافی برای دسترسی به این صفحه را ندارید."
+

@@ -1,0 +1,61 @@
+/**
+ * Vazir Font - Persian Font
+ * https://github.com/rastikerdar/vazir-font
+ * Licensed under OFL (SIL Open Font License)
+ */
+
+/* 
+ * Note: For better performance and to comply with WordPress repository guidelines,
+ * fonts are loaded from a CDN. If you prefer to self-host, download the fonts from:
+ * https://github.com/rastikerdar/vazir-font/releases
+ * 
+ * Place the font files in this directory and uncomment the @font-face rules below.
+ */
+
+/* CDN Version (Recommended for development) */
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css');
+
+/* Self-Hosted Version (Uncomment after downloading fonts)
+@font-face {
+	font-family: 'Vazir';
+	src: url('Vazir-Regular.woff2') format('woff2'),
+		 url('Vazir-Regular.woff') format('woff');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Vazir';
+	src: url('Vazir-Bold.woff2') format('woff2'),
+		 url('Vazir-Bold.woff') format('woff');
+	font-weight: bold;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Vazir';
+	src: url('Vazir-Medium.woff2') format('woff2'),
+		 url('Vazir-Medium.woff') format('woff');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Vazir';
+	src: url('Vazir-Light.woff2') format('woff2'),
+		 url('Vazir-Light.woff') format('woff');
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+*/
+
+/* Apply Vazir font to Persian text */
+.asn-persian,
+.asn-persian * {
+	font-family: 'Vazir', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+}
+

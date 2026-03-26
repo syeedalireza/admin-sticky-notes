@@ -1,0 +1,253 @@
+# Copyright (C) 2024 Admin Sticky Notes
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Admin Sticky Notes 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/admin-sticky-notes\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: admin/class-admin-menu.php
+msgid "Sticky Notes"
+msgstr ""
+
+msgid "All Notes"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Are you sure you want to delete this note?"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
+msgid "An error occurred. Please try again."
+msgstr ""
+
+msgid "Title is required."
+msgstr ""
+
+msgid "Saved!"
+msgstr ""
+
+msgid "Deleted!"
+msgstr ""
+
+msgid "New Note"
+msgstr ""
+
+msgid "Edit Note"
+msgstr ""
+
+#: admin/class-dashboard-widget.php
+msgid "My Sticky Notes"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Completed"
+msgstr ""
+
+msgid "No active notes. Create your first note!"
+msgstr ""
+
+msgid "View All Notes"
+msgstr ""
+
+msgid "Add New"
+msgstr ""
+
+#: admin/partials/admin-display.php
+msgid "Add New Note"
+msgstr ""
+
+msgid "Search notes..."
+msgstr ""
+
+msgid "All Types"
+msgstr ""
+
+msgid "Note"
+msgstr ""
+
+msgid "Todo"
+msgstr ""
+
+msgid "Reminder"
+msgstr ""
+
+msgid "Important"
+msgstr ""
+
+msgid "All Priorities"
+msgstr ""
+
+msgid "Low"
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "High"
+msgstr ""
+
+msgid "Urgent"
+msgstr ""
+
+msgid "All Status"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
+msgid "Loading notes..."
+msgstr ""
+
+msgid "No notes found. Create your first note!"
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Priority"
+msgstr ""
+
+msgid "Color"
+msgstr ""
+
+msgid "Yellow"
+msgstr ""
+
+msgid "Blue"
+msgstr ""
+
+msgid "Green"
+msgstr ""
+
+msgid "Pink"
+msgstr ""
+
+msgid "Orange"
+msgstr ""
+
+msgid "Purple"
+msgstr ""
+
+msgid "Content"
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
+msgid "Due Date"
+msgstr ""
+
+msgid "Tags"
+msgstr ""
+
+msgid "Comma separated tags"
+msgstr ""
+
+msgid "Share with all administrators"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Save Note"
+msgstr ""
+
+#: admin/partials/settings-display.php
+msgid "Settings saved successfully!"
+msgstr ""
+
+msgid "Default Color"
+msgstr ""
+
+msgid "Default Priority"
+msgstr ""
+
+msgid "Dashboard Widget Limit"
+msgstr ""
+
+msgid "Number of notes to display in the dashboard widget."
+msgstr ""
+
+msgid "Auto-save Interval (seconds)"
+msgstr ""
+
+msgid "How often to auto-save notes while editing."
+msgstr ""
+
+msgid "Notifications"
+msgstr ""
+
+msgid "Enable dashboard notifications"
+msgstr ""
+
+msgid "Enable email reminders for due dates"
+msgstr ""
+
+msgid "Display Options"
+msgstr ""
+
+msgid "Show sticky notes on all admin pages"
+msgstr ""
+
+msgid "If enabled, you can see floating sticky notes on any admin page."
+msgstr ""
+
+#: includes/class-ajax-handler.php
+msgid "Permission denied."
+msgstr ""
+
+msgid "Note not found."
+msgstr ""
+
+msgid "Note updated successfully."
+msgstr ""
+
+msgid "Failed to update note."
+msgstr ""
+
+msgid "Note created successfully."
+msgstr ""
+
+msgid "Failed to create note."
+msgstr ""
+
+msgid "Invalid note ID."
+msgstr ""
+
+msgid "Note deleted successfully."
+msgstr ""
+
+msgid "Failed to delete note."
+msgstr ""
+
+msgid "Status updated."
+msgstr ""
+
+msgid "Failed to update status."
+msgstr ""
+
+msgid "Position updated."
+msgstr ""
+
+msgid "Failed to update position."
+msgstr ""
+
